@@ -1,5 +1,6 @@
 # Facebook Bulk Unfriend Script
 
+
 A lightweight JavaScript console script (`facebook-unfriend.js`) to automate unfriending multiple friends on Facebook directly from your browser's Developer Console.
 
 ## Features
